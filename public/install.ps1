@@ -1,5 +1,5 @@
-# Source: github.com/llamastash/llamastash@v0.11.0/scripts/install.ps1
-# SHA-256 verified by .github/workflows/release.yml on 2026-11-03.
+# Source: github.com/llamastash/llamastash@v0.12.0/scripts/install.ps1
+# SHA-256 verified by .github/workflows/release.yml on 2026-11-20.
 # install.ps1 — install llamastash from GitHub Releases on Windows.
 #
 # Usage:
