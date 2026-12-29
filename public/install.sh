@@ -1,5 +1,5 @@
-# Source: github.com/llamastash/llamastash@v0.12.1/scripts/install.sh
-# SHA-256 verified by .github/workflows/release.yml on 2026-11-23.
+# Source: github.com/llamastash/llamastash@v0.12.2/scripts/install.sh
+# SHA-256 verified by .github/workflows/release.yml on 2026-12-29.
 #!/bin/sh
 #
 # install.sh — install llamastash from GitHub Releases.
